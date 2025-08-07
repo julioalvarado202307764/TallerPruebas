@@ -1,0 +1,11 @@
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\bin\Debug\net8.0\MiBiblioteca.deps.json
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\bin\Debug\net8.0\MiBiblioteca.dll
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\bin\Debug\net8.0\MiBiblioteca.pdb
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.AssemblyInfoInputs.cache
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.AssemblyInfo.cs
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.dll
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\refint\MiBiblioteca.dll
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\MiBiblioteca.pdb
+C:\Users\daish\OneDrive\Documentos\TallerPruebas\MiBiblioteca\obj\Debug\net8.0\ref\MiBiblioteca.dll
